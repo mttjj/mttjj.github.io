@@ -2,6 +2,7 @@ import os
 import re
 import utils
 import markdown
+from decimal import Decimal, InvalidOperation
 from datetime import date
 from datetime import datetime
 from calendar import month_name
@@ -12,6 +13,90 @@ logger = config.logger
 
 DATE_PATTERN = re.compile(r"# (\d{4}-\d{2}-\d{2}):")
 MEDIA_PATTERN = re.compile(r"\[\[(.*?)\]\]")
+FILM_ENTRY_PATTERN = re.compile(r'<li class="entry films">.*?</li>', re.DOTALL)
+FILM_RATING_PATTERN = re.compile(r"(?P<spacing>\s+)(?P<rating>\S+)(?P<trailing>\s*)$")
+LETTER_GRADE_RATINGS = {
+    "A+": Decimal("5"),
+    "A": Decimal("4.5"),
+    "A-": Decimal("4"),
+    "B+": Decimal("3.5"),
+    "B": Decimal("3"),
+    "B-": Decimal("2.5"),
+    "C+": Decimal("2"),
+    "C": Decimal("1.5"),
+    "C-": Decimal("1"),
+    "D": Decimal("0.5"),
+    "D-": Decimal("0.5"),
+}
+LEGACY_RATINGS = {"+", "0", "-"}
+
+
+def rating_to_stars(rating):
+    """Convert a letter grade or half-step numeric rating to star text."""
+    if rating in LEGACY_RATINGS:
+        return rating
+
+    if re.fullmatch(r"★*1/2", rating):
+        return rating[:-3] + "½"
+
+    if rating == "++":
+        score = Decimal("5")
+    elif rating in LETTER_GRADE_RATINGS:
+        score = LETTER_GRADE_RATINGS[rating]
+    else:
+        try:
+            score = Decimal(rating)
+        except InvalidOperation:
+            return None
+
+        doubled_score = score * 2
+        if (
+            not score.is_finite()
+            or score < Decimal("0.5")
+            or score > Decimal("5")
+            or doubled_score != doubled_score.to_integral_value()
+        ):
+            raise ValueError(
+                f"numeric ratings must be from 0.5 to 5 in 0.5 increments: {rating!r}"
+            )
+
+    full_stars = int(score)
+    half_star = score - full_stars == Decimal("0.5")
+    return "★" * full_stars + ("½" if half_star else "")
+
+
+def convert_film_ratings(html, file_path=None):
+    """Replace film rating suffixes with text stars in rendered HTML."""
+
+    def convert_entry(match):
+        entry = match.group(0)
+        link_end = entry.rfind("</a>")
+        item_end = entry.rfind("</li>")
+        if link_end == -1 or item_end <= link_end:
+            return entry
+
+        suffix_start = link_end + len("</a>")
+        suffix = entry[suffix_start:item_end]
+        rating_match = FILM_RATING_PATTERN.search(suffix)
+        if not rating_match:
+            return entry
+
+        rating = rating_match.group("rating")
+        try:
+            stars = rating_to_stars(rating)
+        except ValueError as error:
+            location = f" in {file_path}" if file_path else ""
+            message = f"Invalid film rating {rating!r}{location}: {error}"
+            raise ValueError(message) from error
+
+        if stars is None:
+            return entry
+
+        rating_start = suffix_start + rating_match.start("rating")
+        rating_end = suffix_start + rating_match.end("rating")
+        return entry[:rating_start] + stars + entry[rating_end:]
+
+    return FILM_ENTRY_PATTERN.sub(convert_entry, html)
 
 
 def rename_diet_pages(dir):
@@ -253,7 +338,7 @@ def clean_and_format_content(file_path, content_lines):
     # Add CSS classes to list items with media links
     html = add_css_classes(html)
 
-    return html
+    return convert_film_ratings(html, file_path)
 
 
 if __name__ == "__main__":
