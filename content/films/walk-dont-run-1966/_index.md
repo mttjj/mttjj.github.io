@@ -1,4 +1,4 @@
 +++
-title = "Walk, Don’t Run (1966)"
+title = "Walk Don’t Run (1966)"
 +++
 
