@@ -2,9 +2,8 @@
 <h1>{{ .Title }}</h1>
 <p>Deep in the throes of the COVID pandemic, I began a project to watch every film nominated for Best Picture at the
   Oscars. While I acknowledge that the Oscars can be somewhat problematic at times, I just wanted to watch a lot of good
-  films so I figured this was a good enough place to start.</br></br>
-  The films are categorized by the year the ceremony took place.</br></br>
-  <strong>Bold</strong> indicates the Academy winner; <u>underlined</u> indicates my winner.
+  films so I figured this was a good enough place to start. The films are categorized by the year the ceremony took
+  place and ordered alphabetically within each year.
 </p>
 {{- $compared := 0 }}
 {{- $matched := 0 }}
@@ -27,7 +26,9 @@
   {{- end }}
 {{- end }}
 {{ if $compared }}
-<p>As of {{ $latest }}, my pick matches the Academy's {{ $matched }} {{ if eq $matched 1 }}time{{ else }}times{{ end }} ({{ printf "%.1f%%" (div (mul 100.0 $matched) $compared) }}).</p>
+<p><u>My winner</u> and <strong>Academy winner</strong> match as of {{ $latest }}: {{ $matched }}/{{ $compared }} ({{
+  printf "%.0f%%"
+  (div (mul 100.0 $matched) $compared) }})</p>
 {{ else }}
 <p>No years have both my pick and an Academy winner yet.</p>
 {{ end }}
@@ -40,28 +41,47 @@
   {{ range .Site.Data.oscars }}
   <section id="{{ .decade }}s" class="oscar-decade">
     {{ range .years }}
-    <h3>{{ .label }}</h3>
-    <ul>
-      {{ range .films }}
-      {{ $film := . }}
+    <h3 class="oscar-year">{{ .label }}</h3>
+    <ul class="oscar-films">
+      {{ range .films -}}
+      {{- $title := replaceRE ` \([0-9]{4}\)$` "" .title -}}
       <li>
         {{- if .academy_winner }}<strong>{{ end -}}
           {{- if .personal_winner }}<u>{{ end -}}
             {{- with $.Site.GetPage (printf "/films/%s" .slug) -}}
-            <a href="{{ .RelPermalink }}">{{ $film.title }}</a>
+            <a href="{{ .RelPermalink }}">{{ $title }}</a>
             {{- else -}}
-            {{ .title }}
+            {{ $title }}
             {{- end -}}
             {{- if .personal_winner }}</u>{{ end -}}
           {{- if .academy_winner }}</strong>{{ end -}}
       </li>
-      {{ end }}
+      {{- end }}
     </ul>
     {{ end }}
   </section>
   {{ end }}
 </content>
 <style>
+  .oscar-year {
+    text-align: center;
+  }
+
+  .oscar-films {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .oscar-films li {
+    display: inline;
+  }
+
+  .oscar-films li+li::before {
+    content: "·";
+    padding: 0 0.45em;
+  }
+
   .oscar-decades {
     display: flex;
     flex-wrap: wrap;
