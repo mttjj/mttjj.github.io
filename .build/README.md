@@ -32,6 +32,7 @@
 - `update_site.py`: Main orchestrator (runs sub-scripts in sequence)
 - `setup.py`: One-time initialization (creates venv, installs deps)
 - `export_notes.py`, `transform_taxonomies.py`, `transform_diets.py`, `move_files.py`, `perform_scm_operations.py`: Individual tasks
+- `export_oscars.py`: Exports the Academy Award for Best Picture note to `data/oscars.json` for the `/oscars/` page
 - `configuration.py`: Shared paths and logging
 - `utils.py`: Shared utilities
 

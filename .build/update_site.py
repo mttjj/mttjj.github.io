@@ -71,6 +71,9 @@ def build_site():
             [venv_python, paths.base_dir / "generate_media_stats.py"], check=True
         )
 
+        logger.info("Exporting Oscar nominees")
+        subprocess.run([venv_python, paths.base_dir / "export_oscars.py"], check=True)
+
         logger.info("Performing SCM Operations")
         subprocess.run(
             [venv_python, paths.base_dir / "perform_scm_operations.py"], check=True

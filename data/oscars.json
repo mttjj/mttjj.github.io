@@ -1,0 +1,4273 @@
+[
+  {
+    "decade": 1920,
+    "years": [
+      {
+        "label": "1929",
+        "films": [
+          {
+            "title": "7th Heaven (1927)",
+            "slug": "7th-heaven-1927",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Racket (1928)",
+            "slug": "the-racket-1928",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Wings (1927)",
+            "slug": "wings-1927",
+            "academy_winner": true,
+            "personal_winner": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "decade": 1930,
+    "years": [
+      {
+        "label": "1930",
+        "films": [
+          {
+            "title": "Alibi (1929)",
+            "slug": "alibi-1929",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Hollywood Revue (1929)",
+            "slug": "the-hollywood-revue-1929",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "In Old Arizona (1929)",
+            "slug": "in-old-arizona-1929",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "The Broadway Melody (1929)",
+            "slug": "the-broadway-melody-1929",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "The Patriot (1928)",
+            "slug": "the-patriot-1928",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1931",
+        "films": [
+          {
+            "title": "All Quiet on the Western Front (1930)",
+            "slug": "all-quiet-on-the-western-front-1930",
+            "academy_winner": true,
+            "personal_winner": true
+          },
+          {
+            "title": "Disraeli (1929)",
+            "slug": "disraeli-1929",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Big House (1930)",
+            "slug": "the-big-house-1930",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Divorcee (1930)",
+            "slug": "the-divorcee-1930",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Love Parade (1930)",
+            "slug": "the-love-parade-1930",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1932",
+        "films": [
+          {
+            "title": "Cimarron (1931)",
+            "slug": "cimarron-1931",
+            "academy_winner": true,
+            "personal_winner": true
+          },
+          {
+            "title": "East Lynne (1931)",
+            "slug": "east-lynne-1931",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Skippy (1931)",
+            "slug": "skippy-1931",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Front Page (1931)",
+            "slug": "the-front-page-1931",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Trader Horn (1931)",
+            "slug": "trader-horn-1931",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1933",
+        "films": [
+          {
+            "title": "Arrowsmith (1931)",
+            "slug": "arrowsmith-1931",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Bad Girl (1931)",
+            "slug": "bad-girl-1931",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Five Star Final (1931)",
+            "slug": "five-star-final-1931",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Grand Hotel (1932)",
+            "slug": "grand-hotel-1932",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "One Hour With You (1932)",
+            "slug": "one-hour-with-you-1932",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Shanghai Express (1932)",
+            "slug": "shanghai-express-1932",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Champ (1931)",
+            "slug": "the-champ-1931",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "The Smiling Lieutenant (1931)",
+            "slug": "the-smiling-lieutenant-1931",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1934*",
+        "films": [
+          {
+            "title": "42nd Street (1933)",
+            "slug": "42nd-street-1933",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "A Farewell to Arms (1932)",
+            "slug": "a-farewell-to-arms-1932",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Cavalcade (1933)",
+            "slug": "cavalcade-1933",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "I am a Fugitive from a Chain Gang (1932)",
+            "slug": "i-am-a-fugitive-from-a-chain-gang-1932",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Lady for a Day (1933)",
+            "slug": "lady-for-a-day-1933",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Little Women (1933)",
+            "slug": "little-women-1933",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "She Done Him Wrong (1933)",
+            "slug": "she-done-him-wrong-1933",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Smilin’ Through (1932)",
+            "slug": "smilin-through-1932",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "State Fair (1933)",
+            "slug": "state-fair-1933",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Private Life of Henry VIII (1933)",
+            "slug": "the-private-life-of-henry-viii-1933",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1935",
+        "films": [
+          {
+            "title": "Cleopatra (1934)",
+            "slug": "cleopatra-1934",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Flirtation Walk (1934)",
+            "slug": "flirtation-walk-1934",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Here Comes the Navy (1934)",
+            "slug": "here-comes-the-navy-1934",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Imitation of Life (1934)",
+            "slug": "imitation-of-life-1934",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "It Happened One Night (1934)",
+            "slug": "it-happened-one-night-1934",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "One Night of Love (1934)",
+            "slug": "one-night-of-love-1934",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Barretts of Wimpole Street (1934)",
+            "slug": "the-barretts-of-wimpole-street-1934",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Gay Divorcee (1934)",
+            "slug": "the-gay-divorcee-1934",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The House of Rothschild (1934)",
+            "slug": "the-house-of-rothschild-1934",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Thin Man (1934)",
+            "slug": "the-thin-man-1934",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The White Parade (1934)",
+            "slug": "the-white-parade-1934",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Viva Villa! (1934)",
+            "slug": "viva-villa-1934",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1936",
+        "films": [
+          {
+            "title": "A Midsummer Night’s Dream (1935)",
+            "slug": "a-midsummer-nights-dream-1935",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Alice Adams (1935)",
+            "slug": "alice-adams-1935",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Broadway Melody of 1936 (1935)",
+            "slug": "the-broadway-melody-of-1936-1935",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Captain Blood (1935)",
+            "slug": "captain-blood-1935",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "David Copperfield (1935)",
+            "slug": "david-copperfield-1935",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Les Misérables (1935)",
+            "slug": "les-misérables-1935",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Mutiny on the Bounty (1935)",
+            "slug": "mutiny-on-the-bounty-1935",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Naughty Marietta (1935)",
+            "slug": "naughty-marietta-1935",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Ruggles of Red Gap (1935)",
+            "slug": "ruggles-of-red-gap-1935",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Informer (1935)",
+            "slug": "the-informer-1935",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Lives of a Bengal Lancer (1935)",
+            "slug": "the-lives-of-a-bengal-lancer-1935",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Top Hat (1935)",
+            "slug": "top-hat-1935",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1937",
+        "films": [
+          {
+            "title": "A Tale of Two Cities (1935)",
+            "slug": "a-tale-of-two-cities-1935",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Anthony Adverse (1936)",
+            "slug": "anthony-adverse-1936",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Dodsworth (1936)",
+            "slug": "dodsworth-1936",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Libeled Lady (1936)",
+            "slug": "libeled-lady-1936",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Mr. Deeds Goes to Town (1936)",
+            "slug": "mr.-deeds-goes-to-town-1936",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Romeo and Juliet (1936)",
+            "slug": "romeo-and-juliet-1936",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "San Francisco (1936)",
+            "slug": "san-francisco-1936",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Great Ziegfeld (1936)",
+            "slug": "the-great-ziegfeld-1936",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "The Story of Louis Pasteur (1936)",
+            "slug": "the-story-of-louis-pasteur-1936",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Three Smart Girls (1936)",
+            "slug": "three-smart-girls-1936",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1938",
+        "films": [
+          {
+            "title": "A Star is Born (1937)",
+            "slug": "a-star-is-born-1937",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Captains Courageous (1937)",
+            "slug": "captains-courageous-1937",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Dead End (1937)",
+            "slug": "dead-end-1937",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "In Old Chicago (1938)",
+            "slug": "in-old-chicago-1938",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Lost Horizon (1937)",
+            "slug": "lost-horizon-1937",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "One Hundred Men and a Girl (1937)",
+            "slug": "one-hundred-men-and-a-girl-1937",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Stage Door (1937)",
+            "slug": "stage-door-1937",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Awful Truth (1937)",
+            "slug": "the-awful-truth-1937",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Good Earth (1937)",
+            "slug": "the-good-earth-1937",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Life of Emile Zola (1937)",
+            "slug": "the-life-of-emile-zola-1937",
+            "academy_winner": true,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1939",
+        "films": [
+          {
+            "title": "Alexander’s Ragtime Band (1938)",
+            "slug": "alexanders-ragtime-band-1938",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Boys Town (1938)",
+            "slug": "boys-town-1938",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Four Daughters (1938)",
+            "slug": "four-daughters-1938",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Grand Illusion (1938)",
+            "slug": "grand-illusion-1938",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Jezebel (1938)",
+            "slug": "jezebel-1938",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Pygmalion (1938)",
+            "slug": "pygmalion-1938",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Test Pilot (1938)",
+            "slug": "test-pilot-1938",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Adventures of Robin Hood (1938)",
+            "slug": "the-adventures-of-robin-hood-1938",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Citadel (1938)",
+            "slug": "the-citadel-1938",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "You Can’t Take it With You (1938)",
+            "slug": "you-cant-take-it-with-you-1938",
+            "academy_winner": true,
+            "personal_winner": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "decade": 1940,
+    "years": [
+      {
+        "label": "1940",
+        "films": [
+          {
+            "title": "Dark Victory (1939)",
+            "slug": "dark-victory-1939",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Gone With the Wind (1939)",
+            "slug": "gone-with-the-wind-1939",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Goodbye, Mr. Chips (1939)",
+            "slug": "goodbye-mr.-chips-1939",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Love Affair (1939)",
+            "slug": "love-affair-1939",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Mr. Smith Goes to Washington (1939)",
+            "slug": "mr.-smith-goes-to-washington-1939",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Ninotchka (1939)",
+            "slug": "ninotchka-1939",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Of Mice and Men (1939)",
+            "slug": "of-mice-and-men-1939",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Stagecoach (1939)",
+            "slug": "stagecoach-1939",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Wizard of Oz (1939)",
+            "slug": "the-wizard-of-oz-1939",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Wuthering Heights (1939)",
+            "slug": "wuthering-heights-1939",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1941",
+        "films": [
+          {
+            "title": "All This, and Heaven Too (1940)",
+            "slug": "all-this-and-heaven-too-1940",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Foreign Correspondent (1940)",
+            "slug": "foreign-correspondent-1940",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Kitty Foyle (1940)",
+            "slug": "kitty-foyle-1940",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Our Town (1940)",
+            "slug": "our-town-1940",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Rebecca (1940)",
+            "slug": "rebecca-1940",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "The Grapes of Wrath (1940)",
+            "slug": "the-grapes-of-wrath-1940",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "The Great Dictator (1940)",
+            "slug": "the-great-dictator-1940",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Letter (1940)",
+            "slug": "the-letter-1940",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Long Voyage Home (1940)",
+            "slug": "the-long-voyage-home-1940",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Philadelphia Story (1940)",
+            "slug": "the-philadelphia-story-1940",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1942",
+        "films": [
+          {
+            "title": "Blossoms in the Dust (1941)",
+            "slug": "blossoms-in-the-dust-1941",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Citizen Kane (1941)",
+            "slug": "citizen-kane-1941",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Here Comes Mr. Jordan (1941)",
+            "slug": "here-comes-mr.-jordan-1941",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Hold Back the Dawn (1941)",
+            "slug": "hold-back-the-dawn-1941",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "How Green Was My Valley (1941)",
+            "slug": "how-green-was-my-valley-1941",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "One Foot in Heaven (1941)",
+            "slug": "one-foot-in-heaven-1941",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Sergeant York (1941)",
+            "slug": "sergeant-york-1941",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Suspicion (1941)",
+            "slug": "suspicion-1941",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Little Foxes (1941)",
+            "slug": "the-little-foxes-1941",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Maltese Falcon (1941)",
+            "slug": "the-maltese-falcon-1941",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1943",
+        "films": [
+          {
+            "title": "49th Parallel (1941)",
+            "slug": "49th-parallel-1941",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Kings Row (1942)",
+            "slug": "kings-row-1942",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Mrs. Miniver (1942)",
+            "slug": "mrs.-miniver-1942",
+            "academy_winner": true,
+            "personal_winner": true
+          },
+          {
+            "title": "Random Harvest (1942)",
+            "slug": "random-harvest-1942",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Magnificent Ambersons (1942)",
+            "slug": "the-magnificent-ambersons-1942",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Pied Piper (1942)",
+            "slug": "the-pied-piper-1942",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Pride of the Yankees (1942)",
+            "slug": "the-pride-of-the-yankees-1942",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Talk of the Town (1942)",
+            "slug": "the-talk-of-the-town-1942",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Wake Island (1942)",
+            "slug": "wake-island-1942",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Yankee Doodle Dandy (1942)",
+            "slug": "yankee-doodle-dandy-1942",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1944",
+        "films": [
+          {
+            "title": "Casablanca (1942)",
+            "slug": "casablanca-1942",
+            "academy_winner": true,
+            "personal_winner": true
+          },
+          {
+            "title": "For Whom the Bell Tolls (1943)",
+            "slug": "for-whom-the-bell-tolls-1943",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Heaven Can Wait (1943)",
+            "slug": "heaven-can-wait-1943",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "In Which We Serve (1942)",
+            "slug": "in-which-we-serve-1942",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Madame Curie (1943)",
+            "slug": "madame-curie-1943",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Human Comedy (1943)",
+            "slug": "the-human-comedy-1943",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The More the Merrier (1943)",
+            "slug": "the-more-the-merrier-1943",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Ox-Bow Incident (1943)",
+            "slug": "the-ox-bow-incident-1943",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Song of Bernadette (1943)",
+            "slug": "the-song-of-bernadette-1943",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Watch on the Rhine (1943)",
+            "slug": "watch-on-the-rhine-1943",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1945",
+        "films": [
+          {
+            "title": "Double Indemnity (1944)",
+            "slug": "double-indemnity-1944",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Gaslight (1944)",
+            "slug": "gaslight-1944",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Going My Way (1944)",
+            "slug": "going-my-way-1944",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Since You Went Away (1944)",
+            "slug": "since-you-went-away-1944",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Wilson (1944)",
+            "slug": "wilson-1944",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1946",
+        "films": [
+          {
+            "title": "Anchors Aweigh (1945)",
+            "slug": "anchors-aweigh-1945",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Mildred Pierce (1945)",
+            "slug": "mildred-pierce-1945",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Spellbound (1945)",
+            "slug": "spellbound-1945",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Bells of St. Mary’s (1945)",
+            "slug": "the-bells-of-st.-marys-1945",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Lost Weekend (1945)",
+            "slug": "the-lost-weekend-1945",
+            "academy_winner": true,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1947",
+        "films": [
+          {
+            "title": "Henry V (1944)",
+            "slug": "henry-v-1944",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "It’s a Wonderful Life (1946)",
+            "slug": "its-a-wonderful-life-1946",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Best Years of Our Lives (1946)",
+            "slug": "the-best-years-of-our-lives-1946",
+            "academy_winner": true,
+            "personal_winner": true
+          },
+          {
+            "title": "The Razor’s Edge (1946)",
+            "slug": "the-razors-edge-1946",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Yearling (1946)",
+            "slug": "the-yearling-1946",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1948",
+        "films": [
+          {
+            "title": "Crossfire (1947)",
+            "slug": "crossfire-1947",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Gentleman’s Agreement (1947)",
+            "slug": "gentlemans-agreement-1947",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Great Expectations (1946)",
+            "slug": "great-expectations-1946",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Miracle on 34th Street (1947)",
+            "slug": "miracle-on-34th-street-1947",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Bishop’s Wife (1947)",
+            "slug": "the-bishops-wife-1947",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1949",
+        "films": [
+          {
+            "title": "Hamlet (1948)",
+            "slug": "hamlet-1948",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Johnny Belinda (1948)",
+            "slug": "johnny-belinda-1948",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Red Shoes (1948)",
+            "slug": "the-red-shoes-1948",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Snake Pit (1948)",
+            "slug": "the-snake-pit-1948",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Treasure of the Sierra Madre (1948)",
+            "slug": "the-treasure-of-the-sierra-madre-1948",
+            "academy_winner": false,
+            "personal_winner": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "decade": 1950,
+    "years": [
+      {
+        "label": "1950",
+        "films": [
+          {
+            "title": "A Letter to Three Wives (1949)",
+            "slug": "a-letter-to-three-wives-1949",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "All the King’s Men (1949)",
+            "slug": "all-the-kings-men-1949",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Battleground (1949)",
+            "slug": "battleground-1949",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Heiress (1949)",
+            "slug": "the-heiress-1949",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Twelve O’Clock High (1949)",
+            "slug": "twelve-oclock-high-1949",
+            "academy_winner": false,
+            "personal_winner": true
+          }
+        ]
+      },
+      {
+        "label": "1951",
+        "films": [
+          {
+            "title": "All About Eve (1950)",
+            "slug": "all-about-eve-1950",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Born Yesterday (1950)",
+            "slug": "born-yesterday-1950",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Father of the Bride (1950)",
+            "slug": "father-of-the-bride-1950",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "King Solomon’s Mines (1950)",
+            "slug": "king-solomons-mines-1950",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Sunset Boulevard (1950)",
+            "slug": "sunset-boulevard-1950",
+            "academy_winner": false,
+            "personal_winner": true
+          }
+        ]
+      },
+      {
+        "label": "1952",
+        "films": [
+          {
+            "title": "A Place in the Sun (1951)",
+            "slug": "a-place-in-the-sun-1951",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "A Streetcar Named Desire (1951)",
+            "slug": "a-streetcar-named-desire-1951",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "An American in Paris (1951)",
+            "slug": "an-american-in-paris-1951",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Decision Before Dawn (1951)",
+            "slug": "decision-before-dawn-1951",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Quo Vadis (1951)",
+            "slug": "quo-vadis-1951",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1953",
+        "films": [
+          {
+            "title": "High Noon (1952)",
+            "slug": "high-noon-1952",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Ivanhoe (1952)",
+            "slug": "ivanhoe-1952",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Moulin Rouge (1952)",
+            "slug": "moulin-rouge-1952",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Greatest Show on Earth (1952)",
+            "slug": "the-greatest-show-on-earth-1952",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "The Quiet Man (1952)",
+            "slug": "the-quiet-man-1952",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1954",
+        "films": [
+          {
+            "title": "From Here to Eternity (1953)",
+            "slug": "from-here-to-eternity-1953",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Julius Caesar (1953)",
+            "slug": "julius-caesar-1953",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Roman Holiday (1953)",
+            "slug": "roman-holiday-1953",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Shane (1953)",
+            "slug": "shane-1953",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Robe (1953)",
+            "slug": "the-robe-1953",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1955",
+        "films": [
+          {
+            "title": "On the Waterfront (1954)",
+            "slug": "on-the-waterfront-1954",
+            "academy_winner": true,
+            "personal_winner": true
+          },
+          {
+            "title": "Seven Brides for Seven Brothers (1954)",
+            "slug": "seven-brides-for-seven-brothers-1954",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Caine Mutiny (1954)",
+            "slug": "the-caine-mutiny-1954",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Country Girl (1954)",
+            "slug": "the-country-girl-1954",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Three Coins in the Fountain (1954)",
+            "slug": "three-coins-in-the-fountain-1954",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1956",
+        "films": [
+          {
+            "title": "Love is a Many-Splendored Thing (1955)",
+            "slug": "love-is-a-many-splendored-thing-1955",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Marty (1955)",
+            "slug": "marty-1955",
+            "academy_winner": true,
+            "personal_winner": true
+          },
+          {
+            "title": "Mister Roberts (1955)",
+            "slug": "mister-roberts-1955",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Picnic (1955)",
+            "slug": "picnic-1955",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Rose Tattoo (1955)",
+            "slug": "the-rose-tattoo-1955",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1957",
+        "films": [
+          {
+            "title": "Around the World in 80 Days (1956)",
+            "slug": "around-the-world-in-80-days-1956",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Friendly Persuasion (1956)",
+            "slug": "friendly-persuasion-1956",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Giant (1956)",
+            "slug": "giant-1956",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The King and I (1956)",
+            "slug": "the-king-and-i-1956",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Ten Commandments (1956)",
+            "slug": "the-ten-commandments-1956",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1958",
+        "films": [
+          {
+            "title": "12 Angry Men (1957)",
+            "slug": "12-angry-men-1957",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Peyton Place (1957)",
+            "slug": "peyton-place-1957",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Sayonara (1957)",
+            "slug": "sayonara-1957",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Bridge on the River Kwai (1957)",
+            "slug": "the-bridge-on-the-river-kwai-1957",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Witness for the Prosecution (1957)",
+            "slug": "witness-for-the-prosecution-1957",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1959",
+        "films": [
+          {
+            "title": "Auntie Mame (1958)",
+            "slug": "auntie-mame-1958",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Cat on a Hot Tin Roof (1958)",
+            "slug": "cat-on-a-hot-tin-roof-1958",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Gigi (1958)",
+            "slug": "gigi-1958",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Separate Tables (1958)",
+            "slug": "separate-tables-1958",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Defiant Ones (1958)",
+            "slug": "the-defiant-ones-1958",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "decade": 1960,
+    "years": [
+      {
+        "label": "1960",
+        "films": [
+          {
+            "title": "Anatomy of a Murder (1959)",
+            "slug": "anatomy-of-a-murder-1959",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Ben-Hur (1959)",
+            "slug": "ben-hur-1959",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Room at the Top (1959)",
+            "slug": "room-at-the-top-1959",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Diary of Anne Frank (1959)",
+            "slug": "the-diary-of-anne-frank-1959",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Nun’s Story (1959)",
+            "slug": "the-nuns-story-1959",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1961",
+        "films": [
+          {
+            "title": "Elmer Gantry (1960)",
+            "slug": "elmer-gantry-1960",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Sons and Lovers (1960)",
+            "slug": "sons-and-lovers-1960",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Alamo (1960)",
+            "slug": "the-alamo-1960",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Apartment (1960)",
+            "slug": "the-apartment-1960",
+            "academy_winner": true,
+            "personal_winner": true
+          },
+          {
+            "title": "The Sundowners (1960)",
+            "slug": "the-sundowners-1960",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1962",
+        "films": [
+          {
+            "title": "Fanny (1961)",
+            "slug": "fanny-1961",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Judgment At Nuremberg (1961)",
+            "slug": "judgment-at-nuremberg-1961",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "The Guns of Navarone (1961)",
+            "slug": "the-guns-of-navarone-1961",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Hustler (1961)",
+            "slug": "the-hustler-1961",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "West Side Story (1961)",
+            "slug": "west-side-story-1961",
+            "academy_winner": true,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1963",
+        "films": [
+          {
+            "title": "Lawrence of Arabia (1962)",
+            "slug": "lawrence-of-arabia-1962",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Mutiny on the Bounty (1962)",
+            "slug": "mutiny-on-the-bounty-1962",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Longest Day (1962)",
+            "slug": "the-longest-day-1962",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Music Man (1962)",
+            "slug": "the-music-man-1962",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "To Kill a Mockingbird (1962)",
+            "slug": "to-kill-a-mockingbird-1962",
+            "academy_winner": false,
+            "personal_winner": true
+          }
+        ]
+      },
+      {
+        "label": "1964",
+        "films": [
+          {
+            "title": "America America (1963)",
+            "slug": "america-america-1963",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Cleopatra (1963)",
+            "slug": "cleopatra-1963",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "How the West Was Won (1963)",
+            "slug": "how-the-west-was-won-1963",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Lilies of the Field (1963)",
+            "slug": "lilies-of-the-field-1963",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Tom Jones (1963)",
+            "slug": "tom-jones-1963",
+            "academy_winner": true,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1965",
+        "films": [
+          {
+            "title": "Becket (1964)",
+            "slug": "becket-1964",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Dr. Strangelove (1964)",
+            "slug": "dr.-strangelove-1964",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Mary Poppins (1964)",
+            "slug": "mary-poppins-1964",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "My Fair Lady (1964)",
+            "slug": "my-fair-lady-1964",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Zorba the Greek (1964)",
+            "slug": "zorba-the-greek-1964",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1966",
+        "films": [
+          {
+            "title": "A Thousand Clowns (1965)",
+            "slug": "a-thousand-clowns-1965",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Darling (1965)",
+            "slug": "darling-1965",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Doctor Zhivago (1965)",
+            "slug": "doctor-zhivago-1965",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Ship of Fools (1965)",
+            "slug": "ship-of-fools-1965",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Sound of Music (1965)",
+            "slug": "the-sound-of-music-1965",
+            "academy_winner": true,
+            "personal_winner": true
+          }
+        ]
+      },
+      {
+        "label": "1967",
+        "films": [
+          {
+            "title": "A Man for All Seasons (1966)",
+            "slug": "a-man-for-all-seasons-1966",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Alfie (1966)",
+            "slug": "alfie-1966",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Russians Are Coming, The Russians Are Coming (1966)",
+            "slug": "the-russians-are-coming-the-russians-are-coming-1966",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Sand Pebbles (1966)",
+            "slug": "the-sand-pebbles-1966",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Who’s Afraid of Virginia Woolf? (1966)",
+            "slug": "whos-afraid-of-virginia-woolf-1966",
+            "academy_winner": false,
+            "personal_winner": true
+          }
+        ]
+      },
+      {
+        "label": "1968",
+        "films": [
+          {
+            "title": "Bonnie and Clyde (1967)",
+            "slug": "bonnie-and-clyde-1967",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Doctor Dolittle (1967)",
+            "slug": "doctor-dolittle-1967",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Guess Who’s Coming to Dinner (1967)",
+            "slug": "guess-whos-coming-to-dinner-1967",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "In the Heat of the Night (1967)",
+            "slug": "in-the-heat-of-the-night-1967",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "The Graduate (1967)",
+            "slug": "the-graduate-1967",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1969",
+        "films": [
+          {
+            "title": "Funny Girl (1968)",
+            "slug": "funny-girl-1968",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Oliver! (1968)",
+            "slug": "oliver-1968",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Rachel, Rachel (1968)",
+            "slug": "rachel-rachel-1968",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Romeo and Juliet (1968)",
+            "slug": "romeo-and-juliet-1968",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "The Lion in Winter (1968)",
+            "slug": "the-lion-in-winter-1968",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "decade": 1970,
+    "years": [
+      {
+        "label": "1970",
+        "films": [
+          {
+            "title": "Anne of the Thousand Days (1969)",
+            "slug": "anne-of-the-thousand-days-1969",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Butch Cassidy and the Sundance Kid (1969)",
+            "slug": "butch-cassidy-and-the-sundance-kid-1969",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Hello, Dolly! (1968)",
+            "slug": "hello-dolly-1968",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Midnight Cowboy (1969)",
+            "slug": "midnight-cowboy-1969",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Z (1969)",
+            "slug": "z-1969",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1971",
+        "films": [
+          {
+            "title": "Airport (1970)",
+            "slug": "airport-1970",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Five Easy Pieces (1970)",
+            "slug": "five-easy-pieces-1970",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Love Story (1970)",
+            "slug": "love-story-1970",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "M.A.S.H (1970)",
+            "slug": "m.a.s.h-1970",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Patton (1970)",
+            "slug": "patton-1970",
+            "academy_winner": true,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1972",
+        "films": [
+          {
+            "title": "A Clockwork Orange (1971)",
+            "slug": "a-clockwork-orange-1971",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Fiddler on the Roof (1971)",
+            "slug": "fiddler-on-the-roof-1971",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Nicholas and Alexandra (1971)",
+            "slug": "nicholas-and-alexandra-1971",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The French Connection (1971)",
+            "slug": "the-french-connection-1971",
+            "academy_winner": true,
+            "personal_winner": true
+          },
+          {
+            "title": "The Last Picture Show (1971)",
+            "slug": "the-last-picture-show-1971",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1973",
+        "films": [
+          {
+            "title": "Cabaret (1972)",
+            "slug": "cabaret-1972",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Deliverance (1972)",
+            "slug": "deliverance-1972",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Sounder (1972)",
+            "slug": "sounder-1972",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Emigrants (1971)",
+            "slug": "the-emigrants-1971",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Godfather (1972)",
+            "slug": "the-godfather-1972",
+            "academy_winner": true,
+            "personal_winner": true
+          }
+        ]
+      },
+      {
+        "label": "1974",
+        "films": [
+          {
+            "title": "A Touch of Class (1973)",
+            "slug": "a-touch-of-class-1973",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "American Graffiti (1973)",
+            "slug": "american-graffiti-1973",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Cries and Whispers (1972)",
+            "slug": "cries-and-whispers-1972",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Exorcist (1973)",
+            "slug": "the-exorcist-1973",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Sting (1973)",
+            "slug": "the-sting-1973",
+            "academy_winner": true,
+            "personal_winner": true
+          }
+        ]
+      },
+      {
+        "label": "1975",
+        "films": [
+          {
+            "title": "Chinatown (1974)",
+            "slug": "chinatown-1974",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Lenny (1974)",
+            "slug": "lenny-1974",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Conversation (1974)",
+            "slug": "the-conversation-1974",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Godfather Part II (1974)",
+            "slug": "the-godfather-part-ii-1974",
+            "academy_winner": true,
+            "personal_winner": true
+          },
+          {
+            "title": "The Towering Inferno (1974)",
+            "slug": "the-towering-inferno-1974",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1976",
+        "films": [
+          {
+            "title": "Barry Lyndon (1975)",
+            "slug": "barry-lyndon-1975",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Dog Day Afternoon (1975)",
+            "slug": "dog-day-afternoon-1975",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Jaws (1975)",
+            "slug": "jaws-1975",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Nashville (1975)",
+            "slug": "nashville-1975",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "One Flew Over the Cuckoo’s Nest (1975)",
+            "slug": "one-flew-over-the-cuckoos-nest-1975",
+            "academy_winner": true,
+            "personal_winner": true
+          }
+        ]
+      },
+      {
+        "label": "1977",
+        "films": [
+          {
+            "title": "All the President’s Men (1976)",
+            "slug": "all-the-presidents-men-1976",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Bound for Glory (1976)",
+            "slug": "bound-for-glory-1976",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Network (1976)",
+            "slug": "network-1976",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Rocky (1976)",
+            "slug": "rocky-1976",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Taxi Driver (1976)",
+            "slug": "taxi-driver-1976",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1978",
+        "films": [
+          {
+            "title": "Annie Hall (1977)",
+            "slug": "annie-hall-1977",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Julia (1977)",
+            "slug": "julia-1977",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Star Wars: Episode IV - A New Hope (1977)",
+            "slug": "star-wars-episode-iv-a-new-hope-1977",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "The Goodbye Girl (1977)",
+            "slug": "the-goodbye-girl-1977",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Turning Point (1977)",
+            "slug": "the-turning-point-1977",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1979",
+        "films": [
+          {
+            "title": "An Unmarried Woman (1978)",
+            "slug": "an-unmarried-woman-1978",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Coming Home (1978)",
+            "slug": "coming-home-1978",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Heaven Can Wait (1978)",
+            "slug": "heaven-can-wait-1978",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Midnight Express (1978)",
+            "slug": "midnight-express-1978",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Deer Hunter (1978)",
+            "slug": "the-deer-hunter-1978",
+            "academy_winner": true,
+            "personal_winner": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "decade": 1980,
+    "years": [
+      {
+        "label": "1980",
+        "films": [
+          {
+            "title": "All That Jazz (1979)",
+            "slug": "all-that-jazz-1979",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Apocalypse Now (1979)",
+            "slug": "apocalypse-now-1979",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Breaking Away (1979)",
+            "slug": "breaking-away-1979",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Kramer vs. Kramer (1979)",
+            "slug": "kramer-vs.-kramer-1979",
+            "academy_winner": true,
+            "personal_winner": true
+          },
+          {
+            "title": "Norma Rae (1979)",
+            "slug": "norma-rae-1979",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1981",
+        "films": [
+          {
+            "title": "Coal Miner’s Daughter (1980)",
+            "slug": "coal-miners-daughter-1980",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Ordinary People (1980)",
+            "slug": "ordinary-people-1980",
+            "academy_winner": true,
+            "personal_winner": true
+          },
+          {
+            "title": "Raging Bull (1980)",
+            "slug": "raging-bull-1980",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Tess (1979)",
+            "slug": "tess-1979",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Elephant Man (1980)",
+            "slug": "the-elephant-man-1980",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1982",
+        "films": [
+          {
+            "title": "Atlantic City (1981)",
+            "slug": "atlantic-city-1981",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Chariots of Fire (1981)",
+            "slug": "chariots-of-fire-1981",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "On Golden Pond (1981)",
+            "slug": "on-golden-pond-1981",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Raiders of the Lost Ark (1981)",
+            "slug": "raiders-of-the-lost-ark-1981",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Reds (1981)",
+            "slug": "reds-1981",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1983",
+        "films": [
+          {
+            "title": "E.T. the Extra-Terrestrial (1982)",
+            "slug": "e.t.-the-extra-terrestrial-1982",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Gandhi (1982)",
+            "slug": "gandhi-1982",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Missing (1982)",
+            "slug": "missing-1982",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Verdict (1982)",
+            "slug": "the-verdict-1982",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Tootsie (1982)",
+            "slug": "tootsie-1982",
+            "academy_winner": false,
+            "personal_winner": true
+          }
+        ]
+      },
+      {
+        "label": "1984",
+        "films": [
+          {
+            "title": "Tender Mercies (1983)",
+            "slug": "tender-mercies-1983",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Terms of Endearment (1983)",
+            "slug": "terms-of-endearment-1983",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "The Big Chill (1983)",
+            "slug": "the-big-chill-1983",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Dresser (1983)",
+            "slug": "the-dresser-1983",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Right Stuff (1983)",
+            "slug": "the-right-stuff-1983",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1985",
+        "films": [
+          {
+            "title": "A Passage to India (1984)",
+            "slug": "a-passage-to-india-1984",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "A Soldier’s Story (1984)",
+            "slug": "a-soldiers-story-1984",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Amadeus (1984)",
+            "slug": "amadeus-1984",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Places in the Heart (1984)",
+            "slug": "places-in-the-heart-1984",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "The Killing Fields (1984)",
+            "slug": "the-killing-fields-1984",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1986",
+        "films": [
+          {
+            "title": "Kiss of the Spider Woman (1985)",
+            "slug": "kiss-of-the-spider-woman-1985",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Out of Africa (1985)",
+            "slug": "out-of-africa-1985",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Prizzi’s Honor (1985)",
+            "slug": "prizzis-honor-1985",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Color Purple (1985)",
+            "slug": "the-color-purple-1985",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Witness (1985)",
+            "slug": "witness-1985",
+            "academy_winner": false,
+            "personal_winner": true
+          }
+        ]
+      },
+      {
+        "label": "1987",
+        "films": [
+          {
+            "title": "A Room with a View (1986)",
+            "slug": "a-room-with-a-view-1986",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Children of a Lesser God (1986)",
+            "slug": "children-of-a-lesser-god-1986",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Hannah and Her Sisters (1986)",
+            "slug": "hannah-and-her-sisters-1986",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Platoon (1986)",
+            "slug": "platoon-1986",
+            "academy_winner": true,
+            "personal_winner": true
+          },
+          {
+            "title": "The Mission (1986)",
+            "slug": "the-mission-1986",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1988",
+        "films": [
+          {
+            "title": "Broadcast News (1987)",
+            "slug": "broadcast-news-1987",
+            "academy_winner": false,
+            "personal_winner": true
+          },
+          {
+            "title": "Fatal Attraction (1987)",
+            "slug": "fatal-attraction-1987",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Hope and Glory (1987)",
+            "slug": "hope-and-glory-1987",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Moonstruck (1987)",
+            "slug": "moonstruck-1987",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Last Emperor (1987)",
+            "slug": "the-last-emperor-1987",
+            "academy_winner": true,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1989",
+        "films": [
+          {
+            "title": "Dangerous Liaisons (1988)",
+            "slug": "dangerous-liaisons-1988",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Mississippi Burning (1988)",
+            "slug": "mississippi-burning-1988",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Rain Man (1988)",
+            "slug": "rain-man-1988",
+            "academy_winner": true,
+            "personal_winner": true
+          },
+          {
+            "title": "The Accidental Tourist (1988)",
+            "slug": "the-accidental-tourist-1988",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Working Girl (1988)",
+            "slug": "working-girl-1988",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "decade": 1990,
+    "years": [
+      {
+        "label": "1990",
+        "films": [
+          {
+            "title": "Born on the Fourth of July (1989)",
+            "slug": "born-on-the-fourth-of-july-1989",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Dead Poets Society (1989)",
+            "slug": "dead-poets-society-1989",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Driving Miss Daisy (1989)",
+            "slug": "driving-miss-daisy-1989",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Field of Dreams (1989)",
+            "slug": "field-of-dreams-1989",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "My Left Foot (1989)",
+            "slug": "my-left-foot-1989",
+            "academy_winner": false,
+            "personal_winner": true
+          }
+        ]
+      },
+      {
+        "label": "1991",
+        "films": [
+          {
+            "title": "Awakenings (1990)",
+            "slug": "awakenings-1990",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Dances with Wolves (1990)",
+            "slug": "dances-with-wolves-1990",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Ghost (1990)",
+            "slug": "ghost-1990",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Goodfellas (1990)",
+            "slug": "goodfellas-1990",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Godfather Part III (1990)",
+            "slug": "the-godfather-part-iii-1990",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1992",
+        "films": [
+          {
+            "title": "Beauty and the Beast (1991)",
+            "slug": "beauty-and-the-beast-1991",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Bugsy (1991)",
+            "slug": "bugsy-1991",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "JFK (1991)",
+            "slug": "jfk-1991",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Prince of Tides (1991)",
+            "slug": "the-prince-of-tides-1991",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Silence of the Lambs (1991)",
+            "slug": "the-silence-of-the-lambs-1991",
+            "academy_winner": true,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1993",
+        "films": [
+          {
+            "title": "A Few Good Men (1992)",
+            "slug": "a-few-good-men-1992",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Howards End (1992)",
+            "slug": "howards-end-1992",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Scent of a Woman (1992)",
+            "slug": "scent-of-a-woman-1992",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Crying Game (1992)",
+            "slug": "the-crying-game-1992",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Unforgiven (1992)",
+            "slug": "unforgiven-1992",
+            "academy_winner": true,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1994",
+        "films": [
+          {
+            "title": "In the Name of the Father (1993)",
+            "slug": "in-the-name-of-the-father-1993",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Schindler’s List (1993)",
+            "slug": "schindlers-list-1993",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "The Fugitive (1993)",
+            "slug": "the-fugitive-1993",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Piano (1993)",
+            "slug": "the-piano-1993",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Remains of the Day (1993)",
+            "slug": "the-remains-of-the-day-1993",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1995",
+        "films": [
+          {
+            "title": "Forrest Gump (1994)",
+            "slug": "forrest-gump-1994",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Four Weddings and a Funeral (1994)",
+            "slug": "four-weddings-and-a-funeral-1994",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Pulp Fiction (1994)",
+            "slug": "pulp-fiction-1994",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Quiz Show (1994)",
+            "slug": "quiz-show-1994",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Shawshank Redemption (1994)",
+            "slug": "the-shawshank-redemption-1994",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1996",
+        "films": [
+          {
+            "title": "Apollo 13 (1995)",
+            "slug": "apollo-13-1995",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Babe (1995)",
+            "slug": "babe-1995",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Braveheart (1995)",
+            "slug": "braveheart-1995",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Sense and Sensibility (1995)",
+            "slug": "sense-and-sensibility-1995",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Postman (Il Postino) (1994)",
+            "slug": "the-postman-il-postino-1994",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1997",
+        "films": [
+          {
+            "title": "Fargo (1996)",
+            "slug": "fargo-1996",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Jerry Maguire (1996)",
+            "slug": "jerry-maguire-1996",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Secrets & Lies (1996)",
+            "slug": "secrets-lies-1996",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Shine (1996)",
+            "slug": "shine-1996",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The English Patient (1996)",
+            "slug": "the-english-patient-1996",
+            "academy_winner": true,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1998",
+        "films": [
+          {
+            "title": "As Good as It Gets (1997)",
+            "slug": "as-good-as-it-gets-1997",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Good Will Hunting (1997)",
+            "slug": "good-will-hunting-1997",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "L.A. Confidential (1997)",
+            "slug": "l.a.-confidential-1997",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Fully Monty (1997)",
+            "slug": "the-fully-monty-1997",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Titanic (1997)",
+            "slug": "titanic-1997",
+            "academy_winner": true,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "1999",
+        "films": [
+          {
+            "title": "Elizabeth (1998)",
+            "slug": "elizabeth-1998",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Life Is Beautiful (1998)",
+            "slug": "life-is-beautiful-1998",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Saving Private Ryan (1998)",
+            "slug": "saving-private-ryan-1998",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Shakespeare in Love (1998)",
+            "slug": "shakespeare-in-love-1998",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "The Thin Red Line (1998)",
+            "slug": "the-thin-red-line-1998",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "decade": 2000,
+    "years": [
+      {
+        "label": "2000",
+        "films": [
+          {
+            "title": "American Beauty (1999)",
+            "slug": "american-beauty-1999",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "The Cider House Rules (1999)",
+            "slug": "the-cider-house-rules-1999",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Green Mile (1999)",
+            "slug": "the-green-mile-1999",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Insider (1999)",
+            "slug": "the-insider-1999",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Sixth Sense (1999)",
+            "slug": "the-sixth-sense-1999",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2001",
+        "films": [
+          {
+            "title": "Chocolat (2000)",
+            "slug": "chocolat-2000",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Crouching Tiger, Hidden Dragon (2000)",
+            "slug": "crouching-tiger-hidden-dragon-2000",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Erin Brokovich (2000)",
+            "slug": "erin-brokovich-2000",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Gladiator (2000)",
+            "slug": "gladiator-2000",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Traffic (2000)",
+            "slug": "traffic-2000",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2002",
+        "films": [
+          {
+            "title": "A Beautiful Mind (2001)",
+            "slug": "a-beautiful-mind-2001",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Godsford Park (2001)",
+            "slug": "godsford-park-2001",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "In the Bedroom (2001)",
+            "slug": "in-the-bedroom-2001",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Moulin Rouge! (2001)",
+            "slug": "moulin-rouge-2001",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+            "slug": "the-lord-of-the-rings-the-fellowship-of-the-ring-2001",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2003",
+        "films": [
+          {
+            "title": "Chicago (2002)",
+            "slug": "chicago-2002",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Gangs of New York (2002)",
+            "slug": "gangs-of-new-york-2002",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Hours (2002)",
+            "slug": "the-hours-2002",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Lord of the Rings: The Two Towers (2002)",
+            "slug": "the-lord-of-the-rings-the-two-towers-2002",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Pianist (2002)",
+            "slug": "the-pianist-2002",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2004",
+        "films": [
+          {
+            "title": "Lost in Translation (2003)",
+            "slug": "lost-in-translation-2003",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Master and Commander: The Far Side of the World (2003)",
+            "slug": "master-and-commander-the-far-side-of-the-world-2003",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Mystic River (2003)",
+            "slug": "mystic-river-2003",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Seabiscuit (2003)",
+            "slug": "seabiscuit-2003",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Lord of the Rings: The Return of the King (2003)",
+            "slug": "the-lord-of-the-rings-the-return-of-the-king-2003",
+            "academy_winner": true,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2005",
+        "films": [
+          {
+            "title": "Finding Neverland (2004)",
+            "slug": "finding-neverland-2004",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Million Dollar Baby (2004)",
+            "slug": "million-dollar-baby-2004",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Ray (2004)",
+            "slug": "ray-2004",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Sideways (2004)",
+            "slug": "sideways-2004",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Aviator (2004)",
+            "slug": "the-aviator-2004",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2006",
+        "films": [
+          {
+            "title": "Brokeback Mountain (2005)",
+            "slug": "brokeback-mountain-2005",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Capote (2005)",
+            "slug": "capote-2005",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Crash (2004)",
+            "slug": "crash-2004",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Good Night, and Good Luck (2005)",
+            "slug": "good-night-and-good-luck-2005",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Munich (2005)",
+            "slug": "munich-2005",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2007",
+        "films": [
+          {
+            "title": "Babel (2006)",
+            "slug": "babel-2006",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Letters from Iwo Jima (2006)",
+            "slug": "letters-from-iwo-jima-2006",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Little Miss Sunshine (2006)",
+            "slug": "little-miss-sunshine-2006",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Departed (2006)",
+            "slug": "the-departed-2006",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "The Queen (2006)",
+            "slug": "the-queen-2006",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2008",
+        "films": [
+          {
+            "title": "Atonement (2007)",
+            "slug": "atonement-2007",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Juno (2007)",
+            "slug": "juno-2007",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Michael Clayton (2007)",
+            "slug": "michael-clayton-2007",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "No Country for Old Men (2007)",
+            "slug": "no-country-for-old-men-2007",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "There Will Be Blood (2007)",
+            "slug": "there-will-be-blood-2007",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2009",
+        "films": [
+          {
+            "title": "Frost/Nixon (2008)",
+            "slug": "frost-nixon-2008",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Milk (2008)",
+            "slug": "milk-2008",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Slumdog Millionaire (2008)",
+            "slug": "slumdog-millionaire-2008",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "The Curious Case of Benjamin Button (2008)",
+            "slug": "the-curious-case-of-benjamin-button-2008",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Reader (2008)",
+            "slug": "the-reader-2008",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "decade": 2010,
+    "years": [
+      {
+        "label": "2010",
+        "films": [
+          {
+            "title": "A Serious Man (2009)",
+            "slug": "a-serious-man-2009",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "An Education (2009)",
+            "slug": "an-education-2009",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Avatar (2009)",
+            "slug": "avatar-2009",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "District 9 (2009)",
+            "slug": "district-9-2009",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Inglourious Basterds (2009)",
+            "slug": "inglourious-basterds-2009",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Precious (2009)",
+            "slug": "precious-2009",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Blind Side (2009)",
+            "slug": "the-blind-side-2009",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Hurt Locker (2009)",
+            "slug": "the-hurt-locker-2009",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Up (2009)",
+            "slug": "up-2009",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Up in the Air (2009)",
+            "slug": "up-in-the-air-2009",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2011",
+        "films": [
+          {
+            "title": "127 Hours (2010)",
+            "slug": "127-hours-2010",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Black Swan (2010)",
+            "slug": "black-swan-2010",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Inception (2010)",
+            "slug": "inception-2010",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Fighter (2010)",
+            "slug": "the-fighter-2010",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Kids Are All Right (2010)",
+            "slug": "the-kids-are-all-right-2010",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The King’s Speech (2010)",
+            "slug": "the-kings-speech-2010",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "The Social Network (2010)",
+            "slug": "the-social-network-2010",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Toy Story 3 (2010)",
+            "slug": "toy-story-3-2010",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "True Grit (2010)",
+            "slug": "true-grit-2010",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Winter’s Bone (2010)",
+            "slug": "winters-bone-2010",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2012",
+        "films": [
+          {
+            "title": "Extremely Loud and Incredibly Close (2011)",
+            "slug": "extremely-loud-and-incredibly-close-2011",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Hugo (2011)",
+            "slug": "hugo-2011",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Midnight in Paris (2011)",
+            "slug": "midnight-in-paris-2011",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Moneyball (2011)",
+            "slug": "moneyball-2011",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Artist (2011)",
+            "slug": "the-artist-2011",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "The Descendants (2011)",
+            "slug": "the-descendants-2011",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Help (2011)",
+            "slug": "the-help-2011",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Tree of Life (2011)",
+            "slug": "the-tree-of-life-2011",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "War Horse (2011)",
+            "slug": "war-horse-2011",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2013",
+        "films": [
+          {
+            "title": "Argo (2012)",
+            "slug": "argo-2012",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Armour (2012)",
+            "slug": "armour-2012",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Beasts of the Southern Wild (2012)",
+            "slug": "beasts-of-the-southern-wild-2012",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Django Unchained (2012)",
+            "slug": "django-unchained-2012",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Les Misérables (2012)",
+            "slug": "les-misérables-2012",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Life of Pi (2012)",
+            "slug": "life-of-pi-2012",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Lincoln (2012)",
+            "slug": "lincoln-2012",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Silver Linings Playbook (2012)",
+            "slug": "silver-linings-playbook-2012",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Zero Dark Thirty (2012)",
+            "slug": "zero-dark-thirty-2012",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2014",
+        "films": [
+          {
+            "title": "12 Years a Slave (2013)",
+            "slug": "12-years-a-slave-2013",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "American Hustle (2013)",
+            "slug": "american-hustle-2013",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Captain Phillips (2013)",
+            "slug": "captain-phillips-2013",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Dallas Buyers Club (2013)",
+            "slug": "dallas-buyers-club-2013",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Gravity (2013)",
+            "slug": "gravity-2013",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Her (2014)",
+            "slug": "her-2014",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Nebraska (2013)",
+            "slug": "nebraska-2013",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Philomena (2013)",
+            "slug": "philomena-2013",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Wolf of Wall Street (2013)",
+            "slug": "the-wolf-of-wall-street-2013",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2015",
+        "films": [
+          {
+            "title": "American Sniper (2014)",
+            "slug": "american-sniper-2014",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Birdman (2014)",
+            "slug": "birdman-2014",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Boyhood (2014)",
+            "slug": "boyhood-2014",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Selma (2014)",
+            "slug": "selma-2014",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Grand Budapest Hotel (2014)",
+            "slug": "the-grand-budapest-hotel-2014",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Imitation Game (2014)",
+            "slug": "the-imitation-game-2014",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Theory of Everything (2014)",
+            "slug": "the-theory-of-everything-2014",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Whiplash (2014)",
+            "slug": "whiplash-2014",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2016",
+        "films": [
+          {
+            "title": "Bridge of Spies (2015)",
+            "slug": "bridge-of-spies-2015",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Brooklyn (2015)",
+            "slug": "brooklyn-2015",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Mad Max: Fury Road (2015)",
+            "slug": "mad-max-fury-road-2015",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Room (2015)",
+            "slug": "room-2015",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Spotlight (2015)",
+            "slug": "spotlight-2015",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "The Big Short (2015)",
+            "slug": "the-big-short-2015",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Martian (2015)",
+            "slug": "the-martian-2015",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Revenant (2015)",
+            "slug": "the-revenant-2015",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2017",
+        "films": [
+          {
+            "title": "Arrival (2016)",
+            "slug": "arrival-2016",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Fences (2016)",
+            "slug": "fences-2016",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Hacksaw Ridge (2016)",
+            "slug": "hacksaw-ridge-2016",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Hell or High Water (2016)",
+            "slug": "hell-or-high-water-2016",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Hidden Figures (2016)",
+            "slug": "hidden-figures-2016",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "La La Land (2016)",
+            "slug": "la-la-land-2016",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Lion (2016)",
+            "slug": "lion-2016",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Manchester by the Sea (2016)",
+            "slug": "manchester-by-the-sea-2016",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Moonlight (2016)",
+            "slug": "moonlight-2016",
+            "academy_winner": true,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2018",
+        "films": [
+          {
+            "title": "Call Me By Your Name (2017)",
+            "slug": "call-me-by-your-name-2017",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Darkest Hour (2017)",
+            "slug": "darkest-hour-2017",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Dunkirk (2017)",
+            "slug": "dunkirk-2017",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Get Out (2017)",
+            "slug": "get-out-2017",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Lady Bird (2017)",
+            "slug": "lady-bird-2017",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Phantom Thread (2017)",
+            "slug": "phantom-thread-2017",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Post (2017)",
+            "slug": "the-post-2017",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Shape of Water (2017)",
+            "slug": "the-shape-of-water-2017",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Three Billboards Outside Ebbing, Missouri (2017)",
+            "slug": "three-billboards-outside-ebbing-missouri-2017",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2019",
+        "films": [
+          {
+            "title": "A Star is Born (2018)",
+            "slug": "a-star-is-born-2018",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Black Panther (2018)",
+            "slug": "black-panther-2018",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "BlacKkKlansman (2018)",
+            "slug": "blackkklansman-2018",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Bohemian Rhapsody (2018)",
+            "slug": "bohemian-rhapsody-2018",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Green Book (2018)",
+            "slug": "green-book-2018",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Roma (2018)",
+            "slug": "roma-2018",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Favourite (2018)",
+            "slug": "the-favourite-2018",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Vice (2018)",
+            "slug": "vice-2018",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "decade": 2020,
+    "years": [
+      {
+        "label": "2020",
+        "films": [
+          {
+            "title": "1917 (2019)",
+            "slug": "1917-2019",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Ford v Ferrari (2019)",
+            "slug": "ford-v-ferrari-2019",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Jojo Rabbit (2019)",
+            "slug": "jojo-rabbit-2019",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Joker (2019)",
+            "slug": "joker-2019",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Little Women (2019)",
+            "slug": "little-women-2019",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Marriage Story (2019)",
+            "slug": "marriage-story-2019",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Once Upon A Time… In Hollywood (2019)",
+            "slug": "once-upon-a-time-in-hollywood-2019",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Parasite (2019)",
+            "slug": "parasite-2019",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "The Irishman (2019)",
+            "slug": "the-irishman-2019",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2021",
+        "films": [
+          {
+            "title": "Judas and the Black Messiah (2021)",
+            "slug": "judas-and-the-black-messiah-2021",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Mank (2020)",
+            "slug": "mank-2020",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Minari (2021)",
+            "slug": "minari-2021",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Nomadland (2021)",
+            "slug": "nomadland-2021",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Promising Young Woman (2020)",
+            "slug": "promising-young-woman-2020",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Sound of Metal (2020)",
+            "slug": "sound-of-metal-2020",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Father (2020)",
+            "slug": "the-father-2020",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Trial of the Chicago 7 (2020)",
+            "slug": "the-trial-of-the-chicago-7-2020",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2022",
+        "films": [
+          {
+            "title": "Belfast (2021)",
+            "slug": "belfast-2021",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "CODA (2021)",
+            "slug": "coda-2021",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Don’t Look Up (2021)",
+            "slug": "dont-look-up-2021",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Drive My Car (2021)",
+            "slug": "drive-my-car-2021",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "DUNE (2021)",
+            "slug": "dune-2021",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "King Richard (2021)",
+            "slug": "king-richard-2021",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Licorice Pizza (2021)",
+            "slug": "licorice-pizza-2021",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Nightmare Alley (2021)",
+            "slug": "nightmare-alley-2021",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Power of the Dog (2021)",
+            "slug": "the-power-of-the-dog-2021",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "West Side Story (2021)",
+            "slug": "west-side-story-2021",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2023",
+        "films": [
+          {
+            "title": "All Quiet on the Western Front (2022)",
+            "slug": "all-quiet-on-the-western-front-2022",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Avatar: The Way of Water (2022)",
+            "slug": "avatar-the-way-of-water-2022",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Elvis (2022)",
+            "slug": "elvis-2022",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Everything Everywhere All at Once (2022)",
+            "slug": "everything-everywhere-all-at-once-2022",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Tár (2022)",
+            "slug": "tár-2022",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Banshees of Inisherin (2022)",
+            "slug": "the-banshees-of-inisherin-2022",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Fabelmans (2022)",
+            "slug": "the-fabelmans-2022",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Top Gun: Maverick (2022)",
+            "slug": "top-gun-maverick-2022",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Triangle of Sadness (2022)",
+            "slug": "triangle-of-sadness-2022",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Women Talking (2022)",
+            "slug": "women-talking-2022",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2024",
+        "films": [
+          {
+            "title": "American Fiction (2023)",
+            "slug": "american-fiction-2023",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Anatomy of a Fall (2023)",
+            "slug": "anatomy-of-a-fall-2023",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Barbie (2023)",
+            "slug": "barbie-2023",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Holdovers (2023)",
+            "slug": "the-holdovers-2023",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Killers of the Flower Moon (2023)",
+            "slug": "killers-of-the-flower-moon-2023",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Maestro (2023)",
+            "slug": "maestro-2023",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Oppenheimer (2023)",
+            "slug": "oppenheimer-2023",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Past Lives (2023)",
+            "slug": "past-lives-2023",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Poor Things (2023)",
+            "slug": "poor-things-2023",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Zone of Interest (2023)",
+            "slug": "the-zone-of-interest-2023",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2025",
+        "films": [
+          {
+            "title": "A Complete Unknown (2024)",
+            "slug": "a-complete-unknown-2024",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Anora (2024)",
+            "slug": "anora-2024",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "Conclave (2024)",
+            "slug": "conclave-2024",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "DUNE: Part Two (2024)",
+            "slug": "dune-part-two-2024",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Emilia Pérez (2024)",
+            "slug": "emilia-pérez-2024",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "I’m Still Here (2024)",
+            "slug": "im-still-here-2024",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Nickel Boys (2024)",
+            "slug": "nickel-boys-2024",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Brutalist (2024)",
+            "slug": "the-brutalist-2024",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "The Substance (2024)",
+            "slug": "the-substance-2024",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Wicked (2024)",
+            "slug": "wicked-2024",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      },
+      {
+        "label": "2026",
+        "films": [
+          {
+            "title": "Bugonia (2025)",
+            "slug": "bugonia-2025",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "F1 (2025)",
+            "slug": "f1-2025",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Frankenstein (2025)",
+            "slug": "frankenstein-2025",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Hamnet (2025)",
+            "slug": "hamnet-2025",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Marty Supreme (2025)",
+            "slug": "marty-supreme-2025",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "One Battle After Another (2025)",
+            "slug": "one-battle-after-another-2025",
+            "academy_winner": true,
+            "personal_winner": false
+          },
+          {
+            "title": "The Secret Agent (2025)",
+            "slug": "the-secret-agent-2025",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Sentimental Value (2025)",
+            "slug": "sentimental-value-2025",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Sinners (2025)",
+            "slug": "sinners-2025",
+            "academy_winner": false,
+            "personal_winner": false
+          },
+          {
+            "title": "Train Dreams (2025)",
+            "slug": "train-dreams-2025",
+            "academy_winner": false,
+            "personal_winner": false
+          }
+        ]
+      }
+    ]
+  }
+]

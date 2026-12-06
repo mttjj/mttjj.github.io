@@ -1,0 +1,97 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<p>Deep in the throes of the COVID pandemic, I began a project to watch every film nominated for Best Picture at the
+  Oscars. While I acknowledge that the Oscars can be somewhat problematic at times, I just wanted to watch a lot of good
+  films so I figured this was a good enough place to start.</br></br>
+  The films are categorized by the year the ceremony took place.</br></br>
+  <strong>Bold</strong> indicates the Academy winner; <u>underlined</u> indicates my winner.
+</p>
+{{- $compared := 0 }}
+{{- $matched := 0 }}
+{{- $latest := "" }}
+{{- range .Site.Data.oscars }}
+  {{- range .years }}
+    {{- $hasPick := false }}
+    {{- $hasAcademyWinner := false }}
+    {{- $matches := false }}
+    {{- range .films }}
+      {{- if .personal_winner }}{{ $hasPick = true }}{{ end }}
+      {{- if .academy_winner }}{{ $hasAcademyWinner = true }}{{ end }}
+      {{- if and .personal_winner .academy_winner }}{{ $matches = true }}{{ end }}
+    {{- end }}
+    {{- if $hasPick }}{{ $latest = replace .label "*" "" }}{{ end }}
+    {{- if and $hasPick $hasAcademyWinner }}
+      {{- $compared = add $compared 1 }}
+      {{- if $matches }}{{ $matched = add $matched 1 }}{{ end }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{ if $compared }}
+<p>As of {{ $latest }}, my pick matches the Academy's {{ $matched }} {{ if eq $matched 1 }}time{{ else }}times{{ end }} ({{ printf "%.1f%%" (div (mul 100.0 $matched) $compared) }}).</p>
+{{ else }}
+<p>No years have both my pick and an Academy winner yet.</p>
+{{ end }}
+<nav aria-label="Oscar decades" class="oscar-decades">
+  {{ range .Site.Data.oscars }}
+  <a href="#{{ .decade }}s">{{ .decade }}s</a>
+  {{ end }}
+</nav>
+<content>
+  {{ range .Site.Data.oscars }}
+  <section id="{{ .decade }}s" class="oscar-decade">
+    {{ range .years }}
+    <h3>{{ .label }}</h3>
+    <ul>
+      {{ range .films }}
+      {{ $film := . }}
+      <li>
+        {{- if .academy_winner }}<strong>{{ end -}}
+          {{- if .personal_winner }}<u>{{ end -}}
+            {{- with $.Site.GetPage (printf "/films/%s" .slug) -}}
+            <a href="{{ .RelPermalink }}">{{ $film.title }}</a>
+            {{- else -}}
+            {{ .title }}
+            {{- end -}}
+            {{- if .personal_winner }}</u>{{ end -}}
+          {{- if .academy_winner }}</strong>{{ end -}}
+      </li>
+      {{ end }}
+    </ul>
+    {{ end }}
+  </section>
+  {{ end }}
+</content>
+<style>
+  .oscar-decades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25em 0.75em;
+  }
+
+  .oscar-decades a {
+    margin: 0;
+  }
+
+  .oscar-decades a[aria-current="location"] {
+    font-weight: bold;
+    text-decoration: underline;
+  }
+</style>
+<script>
+  (() => {
+    const links = [...document.querySelectorAll(".oscar-decades a")];
+    const sections = [...document.querySelectorAll(".oscar-decade")];
+    function showDecade() {
+      const selected = sections.find(section => `#${section.id}` === location.hash) || sections[0];
+      if (!selected) return;
+      sections.forEach(section => { section.hidden = section !== selected; });
+      links.forEach(link => {
+        if (link.hash === `#${selected.id}`) link.setAttribute("aria-current", "location");
+        else link.removeAttribute("aria-current");
+      });
+    }
+    window.addEventListener("hashchange", showDecade);
+    showDecade();
+  })();
+</script>
+{{ end }}
