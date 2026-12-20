@@ -5831,7 +5831,7 @@
     "2026-12-16": 1,
     "2026-12-17": 2,
     "2026-12-18": 2,
-    "2026-12-19": 0,
+    "2026-12-19": 4,
     "2026-12-20": 0,
     "2026-12-21": 0,
     "2026-12-22": 0,
@@ -6029,13 +6029,13 @@
     "2026": {
       "books": 29,
       "comics": 49,
-      "days_logged": 315,
+      "days_logged": 316,
       "films": 70,
       "graphic-novels": 2,
       "live-theatre": 4,
       "manga": 0,
-      "total_entries": 195,
-      "tv-series": 22,
+      "total_entries": 197,
+      "tv-series": 24,
       "video-games": 19
     }
   }
