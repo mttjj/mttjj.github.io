@@ -5843,7 +5843,7 @@
     "2026-12-28": 2,
     "2026-12-29": 2,
     "2026-12-30": 1,
-    "2026-12-31": 0
+    "2026-12-31": 4
   },
   "yearly": {
     "2011": {
@@ -6029,12 +6029,12 @@
     "2026": {
       "books": 29,
       "comics": 49,
-      "days_logged": 327,
-      "films": 71,
+      "days_logged": 328,
+      "films": 72,
       "graphic-novels": 2,
       "live-theatre": 4,
       "manga": 0,
-      "total_entries": 203,
+      "total_entries": 204,
       "tv-series": 28,
       "video-games": 20
     }
